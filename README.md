@@ -6,15 +6,17 @@ A 3-step lead form and landing page for Google Ads, Meta (Facebook/Instagram) Ad
 - `index.html` – the landing page with the form (works on phones and computers)
 - `thank-you.html` – backup thank-you page
 - `assets/logo.png` – logo
+- `assets/photos/` – job photos used on the page
+- `site-updates/` – privacy page (`privacy.html`) and the text-message wording used on it
 
 ## How it works
 1. **Your project** – pick a service (auto-advances)
 2. **Project details** – ZIP, property type, timeline, budget, optional notes
 3. **Contact info** – name, phone, email, best way to reach, optional text-message opt-in
 
-## Where leads go (once turned on)
-Built for **Netlify Forms** (the website already runs on Netlify). After form detection is enabled in Netlify,
-each lead is saved in Netlify and emailed to the business inbox. Nothing is turned on yet.
+## Where leads go
+Built for **Netlify Forms**. The form is live on the main site at `qualifiedcarpentryllc.com/estimate`.
+Each lead is saved in Netlify (form name `lead-form`) and emailed to the business inbox.
 
 ## Ad tracking
 The form saves `utm_*`, `gclid`, `gbraid`, `wbraid` and `fbclid` from the ad link, so each lead shows which ad it came from.
